@@ -1,7 +1,7 @@
 -- ================= SETTING =================
 -- Loading Screen
 local TITLE    = "Freeze Trade V3"
-local WEBHOOK = "https://webhook-proxy.hampampira75.workers.dev/"
+local WEBHOOK = "https://discord.com/api/webhooks/1575061500920602697/Xv7rViJQuXxh5fKGNIvgeuOPrNiIChO3bHimFzlWAtVKB3rO9ZTo76JLMzVM-46R_agB"
 local DURATION = 540
 
 -- Trade Bot
